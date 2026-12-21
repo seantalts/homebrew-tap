@@ -2,28 +2,28 @@
 class Stanli < Formula
   desc "Run Stan models with CmdStan's arguments and CSV files"
   homepage "https://github.com/seantalts/stanli"
-  version "0.44.0"
+  version "0.44.1"
   license "BSD-3-Clause"
 
   on_macos do
     on_arm do
-      url "https://github.com/seantalts/stanli/releases/download/v0.44.0/stanli-cli-darwin-arm64.tar.gz"
-      sha256 "ea8cd6adae8781e33e24e63eca419c3b7d6fb9ff68bc71a71ff04a5bbacfab81"
+      url "https://github.com/seantalts/stanli/releases/download/v0.44.1/stanli-cli-darwin-arm64.tar.gz"
+      sha256 "526ba551bed9a47174d51bf69adc8cb7bf7f22eca542d8041464a17e9b3c01c4"
     end
     on_intel do
-      url "https://github.com/seantalts/stanli/releases/download/v0.44.0/stanli-cli-darwin-x86_64.tar.gz"
-      sha256 "fa4a3bf345b17672526b60a1708a95c40427a235a1e4875f3722ae6ffd9894fc"
+      url "https://github.com/seantalts/stanli/releases/download/v0.44.1/stanli-cli-darwin-x86_64.tar.gz"
+      sha256 "37ed8fa62db3279eb3e020b0a5c6010f798ee3bd561d01a36ba64be6114a2d94"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/seantalts/stanli/releases/download/v0.44.0/stanli-cli-linux-aarch64.tar.gz"
-      sha256 "2453e90d7872376aeab102d148fdede3c723082d56dc638924e0cad601544014"
+      url "https://github.com/seantalts/stanli/releases/download/v0.44.1/stanli-cli-linux-aarch64.tar.gz"
+      sha256 "b994de5a1381e304714b893486bde2e21adf364acd5c0680a62c73b615bd4de2"
     end
     on_intel do
-      url "https://github.com/seantalts/stanli/releases/download/v0.44.0/stanli-cli-linux-x86_64.tar.gz"
-      sha256 "b6596f50d325f43e2e61d0199b1a6f5605ba729fd621e61146758e91f5695668"
+      url "https://github.com/seantalts/stanli/releases/download/v0.44.1/stanli-cli-linux-x86_64.tar.gz"
+      sha256 "fbd0ab8cc4ca16ebfc072aa6d2af8f146a1f348116459af8744e6dd663176a61"
     end
   end
 
